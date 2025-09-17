@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Main Course</title>
+    <link href="style.css" rel="stylesheet">
+    <script src="script.js" defer></script>
+    <script>
+        function selectDish(button) {
+            const dishName = button.parentElement.querySelector(".text").textContent;
+            alert("You have selected " + dishName);
+        }
+    </script>
+</head>
+<body>
+    <div style="position: relative; padding: 15px;">
+        <h1 align="center" style="margin: -10px;">Main Course</h1>
+       <button onclick="goToCart()" class="cartbutton">
+            🛒 Cart
+        </button>
+    </div>
+   
+    <div class="dishes-container">
+        <div class="dish-item">
+            <img src="veg main course/paneer.jpg" class="image" onmouseover="fadeout(this)" onmouseout="fadein(this)">
+            <div class="text">Paneer Butter Masala</div>
+            <h2>Paneer Butter Masala</h2>
+            <h4>Price: Rs 220</h4>
+            <button onclick="selectDish(this)">Select</button>
+        </div>
+
+        <div class="dish-item">
+            <img src="veg main course/dal.jpg" class="image" onmouseover="fadeout(this)" onmouseout="fadein(this)">
+            <div class="text">Dal Makhani</div>
+            <h2>Dal Makhani</h2>
+            <h4>Price: Rs 180</h4>
+            <button onclick="selectDish(this)">Select</button>
+        </div>
+
+        <div class="dish-item">
+            <img src="veg main course/vegbiryani.jpg" class="image" onmouseover="fadeout(this)" onmouseout="fadein(this)">
+            <div class="text">Veg Biryani</div>
+            <h2>Veg Biryani</h2>
+            <h4>Price: Rs 200</h4>
+            <button onclick="selectDish(this)">Select</button>
+        </div>
+
+        <div class="dish-item">
+            <img src="veg main course/chhole.jpg" class="image" onmouseover="fadeout(this)" onmouseout="fadein(this)">
+            <div class="text">Chole (Chickpea Curry)</div>
+            <h2>Chole (Chickpea Curry)</h2>
+            <h4>Price: Rs 180</h4>
+            <button onclick="selectDish(this)">Select</button>
+        </div>
+
+        <div class="dish-item">
+            <img src="veg main course/baingan.jpg" class="image" onmouseover="fadeout(this)" onmouseout="fadein(this)">
+            <div class="text">Baingan Bharta</div>
+            <h2>Baingan Bharta</h2>
+            <h4>Price: Rs 170</h4>
+            <button onclick="selectDish(this)">Select</button>
+        </div>
+
+        <div class="dish-item">
+            <img src="veg main course/malai.jpg" class="image" onmouseover="fadeout(this)" onmouseout="fadein(this)">
+            <div class="text">Malai Kofta</div>
+            <h2>Malai Kofta</h2>
+            <h4>Price: Rs 190</h4>
+            <button onclick="selectDish(this)">Select</button>
+        </div>
+
+        <div class="dish-item">
+            <img src="veg main course/aloogobi.jpg" class="image" onmouseover="fadeout(this)" onmouseout="fadein(this)">
+            <div class="text">Aloo Gobi</div>
+            <h2>Aloo Gobi</h2>
+            <h4>Price: Rs 180</h4>
+            <button onclick="selectDish(this)">Select</button>
+        </div>
+
+        <div class="dish-item">
+            <img src="veg main course/palakpanner.jpg" class="image" onmouseover="fadeout(this)" onmouseout="fadein(this)">
+            <div class="text">Palak Paneer</div>
+            <h2>Palak Paneer</h2>
+            <h4>Price: Rs 160</h4>
+            <button onclick="selectDish(this)">Select</button>
+        </div>
+
+        <div class="dish-item">
+            <img src="veg main course/kadaipakora.jpg" class="image" onmouseover="fadeout(this)" onmouseout="fadein(this)">
+            <div class="text">Kadhi Pakora</div>
+            <h2>Kadhi Pakora</h2>
+            <h4>Price: Rs 150</h4>
+            <button onclick="selectDish(this)">Select</button>
+        </div>
+
+        <div class="dish-item">
+            <img src="veg main course/veg curry.jpg" class="image" onmouseover="fadeout(this)" onmouseout="fadein(this)">
+            <div class="text">Mixed Vegetable Curry</div>
+            <h2>Mixed Vegetable Curry</h2>
+            <h4>Price: Rs 180</h4>
+            <button onclick="selectDish(this)">Select</button>
+        </div>
+    </div>
+</body>
+</html>

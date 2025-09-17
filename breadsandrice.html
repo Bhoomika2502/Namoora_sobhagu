@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Breads and Rices</title>
+    <link href="style.css" rel="stylesheet">
+    <script src="script.js" defer></script>
+    <style>
+        .food-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    
+}
+
+.dishs-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 300px;
+    padding-left: 50px;
+    padding-right: 50px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.2);
+}
+    </style>
+</head>
+<body>
+    <div style="position: relative; padding: 15px;">
+        <h1 align="center" style="margin: -10px;">Rice Varieties</h1>
+       <button onclick="goToCart()" class="cartbutton">
+            🛒 Cart
+        </button>
+    </div>
+    
+    <div class="dishes-container">
+        <div class="dish-item">
+            <img src="Breads/veg rice.jpg" class="image" onmouseover="fadeout(this)" onmouseout="fadein(this)">
+            <div class="text">Vegetable Rice</div>
+            <h2>Vegetable Rice</h2>
+            <h4>Price: Rs 100</h4>
+            <button onclick="selectDish(this)">Select</button>
+        </div>
+        <div class="dish-item">
+            <img src="Breads/curd.jpg" class="image" onmouseover="fadeout(this)" onmouseout="fadein(this)">
+            <div class="text">Curd Rice</div>
+            <h2>Curd Rice</h2>
+            <h4>Price: Rs 80</h4>
+            <button onclick="selectDish(this)">Select</button>
+        </div>
+        <div class="dish-item">
+            <img src="Breads/khichidi.jpg" class="image" onmouseover="fadeout(this)" onmouseout="fadein(this)">
+            <div class="text">Dal Khichidi</div>
+            <h2>Dal Khichidi</h2>
+            <h4>Price: Rs 90</h4>
+            <button onclick="selectDish(this)">Select</button>
+        </div>
+        <div class="dish-item">
+            <img src="Breads/jeera.jpg" class="image" onmouseover="fadeout(this)" onmouseout="fadein(this)">
+            <div class="text">Jeera Rice</div>
+            <h2>Jeera Rice</h2>
+            <h4>Price: Rs 120</h4>
+            <button onclick="selectDish(this)">Select</button>
+        </div>
+        <div class="dish-item">
+            <img src="Breads/vegpulao.jpg" class="image" onmouseover="fadeout(this)" onmouseout="fadein(this)">
+            <div class="text">Veg Pulao</div>
+            <h2>Veg Pulao</h2>
+            <h4>Price: Rs 150</h4>
+            <button onclick="selectDish(this)">Select</button>
+        </div>
+    </div>
+
+    <h1 align="center">Breads</h1>
+    <div class="food-container">
+        <div class="dishs-item">
+            <img src="Breads/naan.jpg" class="image" onmouseover="fadeout(this)" onmouseout="fadein(this)">
+            <div class="text">Butter Naan</div>
+            <h2>Butter Naan</h2>
+            <h4>Price: Rs 50</h4>
+            <button onclick="selectDish(this)">Select</button>
+        </div>
+        <div class="dishs-item">
+            <img src="Breads/garlic.jpg" class="image" onmouseover="fadeout(this)" onmouseout="fadein(this)">
+            <div class="text">Garlic Bread</div>
+            <h2>Garlic Bread</h2>
+            <h4>Price: Rs 80</h4>
+            <button onclick="selectDish(this)">Select</button>
+        </div>
+        <div class="dishs-item">
+            <img src="Breads/roti.jpg" class="image" onmouseover="fadeout(this)" onmouseout="fadein(this)">
+            <div class="text">Roti (Chapathi)</div>
+            <h2>Roti (Chapathi)</h2>
+            <h4>Price: Rs 30</h4>
+            <button onclick="selectDish(this)">Select</button>
+        </div>
+        <div class="dishs-item">
+            <img src="Breads/paratha.jpg" class="image" onmouseover="fadeout(this)" onmouseout="fadein(this)">
+            <div class="text">Paratha</div>
+            <h2>Paratha</h2>
+            <h4>Price: Rs 50</h4>
+            <button onclick="selectDish(this)">Select</button>
+        </div>
+        <div class="dishs-item">
+            <img src="Breads/cornbread.jpg" class="image" onmouseover="fadeout(this)" onmouseout="fadein(this)">
+            <div class="text">Corn Bread</div>
+            <h2>Corn Bread</h2>
+            <h4>Price: Rs 70</h4>
+            <button onclick="selectDish(this)">Select</button>
+        </div>
+    </div>
+</body>
+</html>

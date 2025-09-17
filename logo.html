@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nammora Sobhagu</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Georgia, serif;
+      background-color: #0b0b0b;
+      color: #ffd700;
+    }
+
+    header {
+      position: relative;
+      background: url('main.png') no-repeat center top;
+      background-size: cover;
+      height: 500px;
+      color: #fff8dc;
+    }
+
+    header .overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-color: rgba(0, 0, 0, 0.5); /* Change opacity here */
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 100px 20px 60px;
+      text-align: center;
+    }
+
+    header .overlay h1 {
+      font-size: 3em;
+      margin: 0;
+      text-shadow: 2px 2px #000;
+    }
+
+    .section {
+      padding: 60px 20px;
+      margin: auto;
+    }
+
+    .story-section {
+      background-color: #2e0a0a;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      align-items: center;
+      width: 100%;
+      margin: 0;
+    }
+
+    .story-text {
+      flex: 1;
+      padding: 20px;
+    }
+
+    .story-text p {
+      font-size: 1.1em;
+      line-height: 1.8;
+      color: #ffeb99;
+    }
+
+    .story-image {
+      flex: 1;
+      padding: 20px;
+    }
+
+    .story-image img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .specials {
+      text-align: center;
+    }
+
+    .specials h2 {
+      font-size: 2.5em;
+      margin-bottom: 40px;
+    }
+
+    .specials-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 40px;
+    }
+    .item img {
+      height: 300px;
+      width: 400px;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+
+    .item img:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="overlay">
+      <h1>NAMMORA SOBHAGU</h1>
+      <p>Authentic Flavors from Our Hometown to Your Plate</p>
+    </div>
+  </header>
+
+  <section class="story-section">
+    <div class="story-text">
+      <h2>Our Story</h2>
+      <p>
+        At Nammora Sobhagu, we bring the rich, flavorful traditions of our hometown to life—one plate at a time. Rooted in generations of culinary wisdom, our dishes celebrate the warmth of family kitchens and the joy of sharing a home-cooked meal.
+From heirloom recipes passed down through time to locally sourced ingredients that honor the land we call home, each dish tells a story—of culture, connection, and care. Whether it's the comfort of a perfectly steamed idli, the crisp bite of a dosa, or the vibrant notes of our spice blends, every bite is a return to simpler times and soulful flavors.
+      </p>
+    </div>
+    <div class="story-image">
+      <img src="ingedients.jpg" alt="Ingredients and spices" />
+    </div>
+  </section>
+
+  <section class="section specials">
+    <h2>Our Specialities</h2>
+    <div class="specials-grid">
+      <div class="item">
+        <h3>Veg</h3>
+        <a href="veg.html">
+          <img src="veglogo.png" alt="Veg Dishes">
+        </a>
+      </div>
+      <div class="item">
+        <h3>Non Veg</h3>
+        <a href="nonveg.html">
+          <img src="nonveglogo.png" alt="Non Veg Dishes">
+        </a>
+      </div>
+      <div class="item">
+        <h3>Desserts & Shakes</h3>
+        <a href="desserts.html">
+          <img src="dessert.png" alt="Desserts and Shakes">
+        </a>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
